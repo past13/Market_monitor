@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "Debug Backend",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin=todo_fs",
+                    "--package=todo_fs",
+                    "--no-default-features",
+                    "--features=server"
+                ],
+                "filter": {
+                    "name": "todo_fs",
+                    "kind": "bin"
+                }
+            },
+            "args": [],
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
