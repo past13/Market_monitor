@@ -4757,6 +4757,7 @@ name = "todo_fs"
 version = "0.1.0"
 dependencies = [
  "dioxus",
+ "dioxus-server",
 ]
 
 [[package]]
